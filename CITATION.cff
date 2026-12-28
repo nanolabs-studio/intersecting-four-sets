@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "To cite this work, please include the exact revision used."
+type: software
+title: "Intersecting 4-sets with covering number four"
+authors:
+  - family-names: "Roldan"
+    given-names: "Diego"
+    affiliation: "Nanø Labs Research"

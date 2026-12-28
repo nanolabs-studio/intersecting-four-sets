@@ -1,0 +1,14 @@
+name = "FourSets"
+version = "1.0.0"
+defaultTargets = ["FourTraces", "FourConflict"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "FourTraces"
+
+[[lean_lib]]
+name = "FourConflict"
